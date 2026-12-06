@@ -1,0 +1,41 @@
+{
+  "hotkeyMode": "hold",
+  "autostart": false,
+  "uiLanguage": "en",
+  "history": {
+    "enabled": true,
+    "maxEntries": 50
+  },
+  "setupComplete": false,
+  "hotkey": "f9",
+  "model": "large-v3-turbo",
+  "device": "auto",
+  "language": "auto",
+  "cleanup": {
+    "enabled": true,
+    "backend": "rules",
+    "envFile": null,
+    "model": "claude-haiku-4-5-20251001",
+    "timeoutSeconds": 6
+  },
+  "audio": {
+    "sampleRate": 16000,
+    "minMs": 300,
+    "maxSeconds": 120,
+    "device": null,
+    "preRollMs": 500
+  },
+  "paste": {
+    "restoreClipboardAfterMs": 400
+  },
+  "ui": {
+    "overlay": true
+  },
+  "livePreview": {
+    "enabled": true,
+    "model": "small",
+    "intervalMs": 800,
+    "mode": "type",
+    "replaceOnFinal": true
+  }
+}
