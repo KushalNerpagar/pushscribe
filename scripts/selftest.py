@@ -904,7 +904,7 @@ def check_phase_one() -> bool:
                 assert history.load_history() == []
                 _ok("History newest-first ordering, cap, disabled/empty skips and clear")
 
-        assert set(i18n.STRINGS["en"]) == set(i18n.STRINGS["de"]) == set(i18n.STRINGS["es"])
+        assert set(i18n.STRINGS["en"]) == set(i18n.STRINGS["de"]) == set(i18n.STRINGS["es"]) == set(i18n.STRINGS["fr"])
         with patch.object(i18n, "_missing", set()), patch.object(i18n.logger, "warning") as warning:
             assert i18n.t("enabled", "unknown") == "Enabled"
             assert i18n.t("enabled", "unknown") == "Enabled"
