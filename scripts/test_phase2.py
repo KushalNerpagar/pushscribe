@@ -133,6 +133,16 @@ class PhaseTwoTests(unittest.TestCase):
         legacy.main.assert_called_once()
         self.assertEqual(webview.create_window.call_args.kwargs['js_api'].page, 'history')
 
+    def test_ui_sounds_hot_reload(self):
+        from src import ui
+        with patch.object(ui, 'load_config', return_value={'ui': {'sounds': False}}), patch.object(ui.threading, 'Thread') as thread_cls:
+            ui.TrayUI.beep_start()
+            ui.TrayUI.beep_error()
+            thread_cls.assert_not_called()
+        with patch.object(ui, 'load_config', return_value={'ui': {'sounds': True}}), patch.object(ui.threading, 'Thread') as thread_cls:
+            ui.TrayUI.beep_start()
+            thread_cls.assert_called_once()
+
     def test_syntax(self):
         for folder in ('src', 'scripts'):
             for path in (ROOT/folder).rglob('*.py'):
