@@ -19,6 +19,7 @@ from typing import Callable, Optional
 import pystray
 from PIL import Image, ImageDraw
 
+from .config import load_config
 from .i18n import t
 
 logger = logging.getLogger(__name__)
@@ -63,6 +64,9 @@ def _draw_icon(color: tuple[int, int, int, int]) -> Image.Image:
 
 
 def _safe_beep(frequency: int, duration_ms: int) -> None:
+    if not load_config().get("ui", {}).get("sounds", True):
+        return
+
     def _play() -> None:
         try:
             winsound.Beep(frequency, duration_ms)
