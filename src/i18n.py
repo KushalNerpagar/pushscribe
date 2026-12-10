@@ -66,6 +66,7 @@ _SETTINGS_STRINGS = {
     'general': ('General', 'Allgemein', 'General'),
     'autostart': ('Start with Windows', 'Mit Windows starten', 'Iniciar con Windows'),
     'overlay': ('Recording overlay', 'Aufnahme-Overlay', 'Superposición de grabación'),
+    'sounds': ('Sound effects', 'Signaltöne', 'Efectos de sonido'),
     'live_typing': ('Live typing', 'Live-Texteingabe', 'Escritura en vivo'),
     'restart_hint': ('Applies after restart', 'Gilt nach einem Neustart', 'Se aplica tras reiniciar'),
     'language': ('Interface language', 'Oberflächensprache', 'Idioma de la interfaz'),
