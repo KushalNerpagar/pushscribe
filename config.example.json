@@ -29,7 +29,8 @@
     "restoreClipboardAfterMs": 400
   },
   "ui": {
-    "overlay": true
+    "overlay": true,
+    "sounds": true
   },
   "livePreview": {
     "enabled": true,

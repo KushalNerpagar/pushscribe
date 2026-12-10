@@ -49,6 +49,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     },
     "ui": {
         "overlay": True,
+        "sounds": True,
     },
     "livePreview": {
         "enabled": True,
