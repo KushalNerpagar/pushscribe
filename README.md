@@ -12,7 +12,7 @@ Local, free push-to-talk dictation for Windows: hold a key, speak, and text appe
 - Pre-roll audio buffer so first words are not cut off.
 - Offline dictation after the first model download.
 - Optional rule-based cleanup or Claude Haiku cleanup.
-- Local dictation history, Windows autostart, and English/German UI.
+- Local dictation history, Windows autostart, and English/German/Spanish UI.
 
 ## Requirements
 
