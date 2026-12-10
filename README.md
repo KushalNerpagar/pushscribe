@@ -69,6 +69,7 @@ Settings are saved in `config.json`. See [config.example.json](config.example.js
 | `audio.preRollMs` | `500` | Buffered audio included before the trigger. |
 | `paste.restoreClipboardAfterMs` | `400` | Delay before restoring the clipboard after pasting. |
 | `ui.overlay` | `true` | Show recording overlay. |
+| `ui.sounds` | `true` | Play short start and error beeps. |
 | `livePreview.enabled` | `true` | Enable live transcription previews. |
 | `livePreview.model` | `"small"` | Preview Whisper model. |
 | `livePreview.intervalMs` | `800` | Interval between preview passes. |
