@@ -103,7 +103,7 @@ class SettingsAPI:
                     raise ValueError("Config patch must be an object")
                 if "hotkey" in patch:
                     config_module.parse_hotkey(patch["hotkey"])
-                for key, allowed in (("uiLanguage", ("en", "de", "es")), ("hotkeyMode", ("hold", "toggle"))):
+                for key, allowed in (("uiLanguage", ("en", "de", "es", "fr")), ("hotkeyMode", ("hold", "toggle"))):
                     if key in patch and patch[key] not in allowed:
                         raise ValueError("Invalid " + key)
                 if "autostart" in patch:

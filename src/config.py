@@ -129,7 +129,7 @@ def load_config(path: Path | None = None) -> dict[str, Any]:
     merged = _deep_merge(DEFAULT_CONFIG, user_config)
     if config_path.exists() and "setupComplete" not in user_config:
         merged["setupComplete"] = True
-    for key, allowed in (("hotkeyMode", ("hold", "toggle")), ("uiLanguage", ("en", "de", "es"))):
+    for key, allowed in (("hotkeyMode", ("hold", "toggle")), ("uiLanguage", ("en", "de", "es", "fr"))):
         if merged[key] not in allowed:
             logger.warning("Invalid %s=%r; using default", key, merged[key])
             merged[key] = DEFAULT_CONFIG[key]
